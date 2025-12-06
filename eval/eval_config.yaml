@@ -1,0 +1,28 @@
+data:
+  # Replace the Windows/mnt path with the Ubuntu extraction root
+  root: /home/meriem/defects4j_llm_context
+
+output:
+  dir: ./results
+
+models:
+  llama3:
+    name: "Llama-3"
+    backend: ollama
+    
+  mistral7b:
+    name: "Mistral-7B-Instruct"
+    backend: ollama
+
+inference:
+  max_tokens: 512
+  temperature: 0.0
+  top_p: 0.95
+  top_k: 40
+
+run:
+  contexts: ["L1_minimal", "L2_tests", "L3_full"]
+  tasks: ["localization", "patch_classification"]
+  batch_size: 1
+  
+output_format: json

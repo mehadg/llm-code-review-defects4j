@@ -1,0 +1,5 @@
+{
+  "bug": "Chart_17",
+  "model": "mistral:7b-instruct",
+  "response": "LINE: 1009 - public int hashCode() {...}"
+}

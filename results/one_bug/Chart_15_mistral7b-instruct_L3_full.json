@@ -1,0 +1,5 @@
+{
+  "bug": "Chart_15",
+  "model": "mistral:7b-instruct",
+  "response": "LINE: 295"
+}
